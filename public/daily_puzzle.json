@@ -1,78 +1,42 @@
 {
-  "epoch": 20786,
-  "date": "2026-11-29",
+  "epoch": 20787,
+  "date": "2026-11-30",
   "buds": [
     {
-      "id": 6,
+      "id": 1,
       "likes": [
-        "emoji_diamond.png",
-        "emoji_donut.png"
+        "emoji_apple.png",
+        "emoji_fox.png"
       ],
-      "dislike": "emoji_watermelon.png",
-      "asset": "bud_7.png"
-    },
-    {
-      "id": 4,
-      "likes": [
-        "emoji_taco.png",
-        "emoji_icecream.png"
-      ],
-      "dislike": "emoji_ufo.png",
-      "asset": "bud_5.png"
-    },
-    {
-      "id": 3,
-      "likes": [
-        "emoji_donut.png",
-        "emoji_icecream.png"
-      ],
-      "dislike": "emoji_ufo.png",
-      "asset": "bud_4.png"
-    },
-    {
-      "id": 5,
-      "likes": [
-        "emoji_taco.png",
-        "emoji_diamond.png"
-      ],
-      "dislike": "emoji_watermelon.png",
-      "asset": "bud_6.png"
+      "dislike": "emoji_rocket.png",
+      "asset": "bud_2.png"
     },
     {
       "id": 0,
       "likes": [
-        "emoji_ufo.png",
+        "emoji_fox.png",
         "emoji_taco.png"
       ],
-      "dislike": "emoji_icecream.png",
+      "dislike": "emoji_mushroom.png",
       "asset": "bud_1.png"
-    },
-    {
-      "id": 7,
-      "likes": [
-        "emoji_ufo.png",
-        "emoji_donut.png"
-      ],
-      "dislike": "emoji_icecream.png",
-      "asset": "bud_8.png"
-    },
-    {
-      "id": 1,
-      "likes": [
-        "emoji_taco.png",
-        "emoji_watermelon.png"
-      ],
-      "dislike": "emoji_diamond.png",
-      "asset": "bud_2.png"
     },
     {
       "id": 2,
       "likes": [
-        "emoji_donut.png",
-        "emoji_watermelon.png"
+        "emoji_fox.png",
+        "emoji_apple.png"
       ],
-      "dislike": "emoji_diamond.png",
+      "dislike": "emoji_car.png",
       "asset": "bud_3.png"
+    },
+    {
+      "id": 3,
+      "likes": [
+        "emoji_fox.png",
+        "emoji_taco.png"
+      ],
+      "dislike": "emoji_palette.png",
+      "asset": "bud_4.png"
     }
   ]
 }
